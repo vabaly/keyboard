@@ -21,12 +21,14 @@ SetTitleMatchMode(2)
 ; 1. 文本操作（全局生效）
 !c::Send("^c")    ; 复制（对应 Command+C）
 !v::Send("^v")    ; 粘贴（对应 Command+V）
+!+v::Send("^+v")  ; 无格式粘贴（对应 Command+Shift+V）
 !x::Send("^x")    ; 剪切（对应 Command+X）
 !a::Send("^a")    ; 全选（对应 Command+A）
 !z::Send("^z")    ; 撤销（对应 Command+Z）
 !y::Send("^y")    ; 重复上一步操作（对应 Command+Y）
 !+z::Send("^y")   ; Win + Shift + Z → Ctrl + Y（重做）
 !s::Send("^s")    ; 保存（对应 Command+S）
+!r::Send("^r")    ; 刷新
 
 ; 2. 窗口操作（全局生效）
 !w::Send("^w") ; 关闭当前窗口（对应 Command+W）
